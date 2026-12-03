@@ -7,3 +7,4 @@ _video/**/voz.mp3
 
 # producao interna dos videos
 _video/
+__pycache__/

@@ -1,0 +1,433 @@
+{
+  "meses": [
+    "set/2026",
+    "out/2026",
+    "nov/2026"
+  ],
+  "mes_atual": "nov/2026",
+  "total_mes_atual": 3266.23,
+  "conferencia": [
+    {
+      "mes": "2026-09",
+      "soma": 1924.9,
+      "lancamentos": 18,
+      "total_fatura": 1924.9,
+      "diferenca": 0.0,
+      "confere": true
+    },
+    {
+      "mes": "2026-10",
+      "soma": 2123.73,
+      "lancamentos": 20,
+      "total_fatura": 2123.73,
+      "diferenca": 0.0,
+      "confere": true
+    },
+    {
+      "mes": "2026-11",
+      "soma": 3266.23,
+      "lancamentos": 36,
+      "total_fatura": 3266.23,
+      "diferenca": 0.0,
+      "confere": true
+    }
+  ],
+  "categorias": [
+    {
+      "categoria": "Mercado",
+      "valor": 1021.46,
+      "pct": 31.3,
+      "lancamentos": 4,
+      "media_mensal": 898.95,
+      "por_mes": {
+        "2026-09": 850.9,
+        "2026-10": 824.5,
+        "2026-11": 1021.46
+      }
+    },
+    {
+      "categoria": "Alimentação fora",
+      "valor": 484.9,
+      "pct": 14.8,
+      "lancamentos": 8,
+      "media_mensal": 298.03,
+      "por_mes": {
+        "2026-09": 228.7,
+        "2026-10": 180.5,
+        "2026-11": 484.9
+      }
+    },
+    {
+      "categoria": "Transporte",
+      "valor": 405.8,
+      "pct": 12.4,
+      "lancamentos": 5,
+      "media_mensal": 263.6,
+      "por_mes": {
+        "2026-09": 192.7,
+        "2026-10": 192.3,
+        "2026-11": 405.8
+      }
+    },
+    {
+      "categoria": "Assinaturas e apps",
+      "valor": 299.5,
+      "pct": 9.2,
+      "lancamentos": 8,
+      "media_mensal": 254.33,
+      "por_mes": {
+        "2026-09": 216.8,
+        "2026-10": 246.7,
+        "2026-11": 299.5
+      }
+    },
+    {
+      "categoria": "Casa",
+      "valor": 289.9,
+      "pct": 8.9,
+      "lancamentos": 1,
+      "media_mensal": 289.9,
+      "por_mes": {
+        "2026-09": 289.9,
+        "2026-10": 289.9,
+        "2026-11": 289.9
+      }
+    },
+    {
+      "categoria": "Vestuário e beleza",
+      "valor": 234.83,
+      "pct": 7.2,
+      "lancamentos": 2,
+      "media_mensal": 128.22,
+      "por_mes": {
+        "2026-09": 0.0,
+        "2026-10": 149.83,
+        "2026-11": 234.83
+      }
+    },
+    {
+      "categoria": "Lazer e presentes",
+      "valor": 129.99,
+      "pct": 4.0,
+      "lancamentos": 1,
+      "media_mensal": 64.0,
+      "por_mes": {
+        "2026-09": 0.0,
+        "2026-10": 62.0,
+        "2026-11": 129.99
+      }
+    },
+    {
+      "categoria": "Saúde",
+      "valor": 129.63,
+      "pct": 4.0,
+      "lancamentos": 2,
+      "media_mensal": 64.61,
+      "por_mes": {
+        "2026-09": 64.2,
+        "2026-10": 0.0,
+        "2026-11": 129.63
+      }
+    },
+    {
+      "categoria": "Pets",
+      "valor": 96.3,
+      "pct": 2.9,
+      "lancamentos": 1,
+      "media_mensal": 64.2,
+      "por_mes": {
+        "2026-09": 0.0,
+        "2026-10": 96.3,
+        "2026-11": 96.3
+      }
+    },
+    {
+      "categoria": "Compras internacionais",
+      "valor": 89.1,
+      "pct": 2.7,
+      "lancamentos": 1,
+      "media_mensal": 29.7,
+      "por_mes": {
+        "2026-09": 0.0,
+        "2026-10": 0.0,
+        "2026-11": 89.1
+      }
+    },
+    {
+      "categoria": "Educação",
+      "valor": 49.7,
+      "pct": 1.5,
+      "lancamentos": 1,
+      "media_mensal": 49.7,
+      "por_mes": {
+        "2026-09": 49.7,
+        "2026-10": 49.7,
+        "2026-11": 49.7
+      }
+    },
+    {
+      "categoria": "Tarifas e encargos",
+      "valor": 35.12,
+      "pct": 1.1,
+      "lancamentos": 2,
+      "media_mensal": 33.04,
+      "por_mes": {
+        "2026-09": 32.0,
+        "2026-10": 32.0,
+        "2026-11": 35.12
+      }
+    }
+  ],
+  "recorrentes": [
+    {
+      "servico": "ACADEMIA FORMA FIT",
+      "chave": "ACADEMIA FORMA FIT",
+      "categoria": "Assinaturas e apps",
+      "valor_mes": 99.9,
+      "valor_ano": 1198.8,
+      "meses": [
+        "set/2026",
+        "out/2026",
+        "nov/2026"
+      ],
+      "alertas": []
+    },
+    {
+      "servico": "STREAMFLIX*ASSINATURA",
+      "chave": "STREAMFLIX",
+      "categoria": "Assinaturas e apps",
+      "valor_mes": 39.9,
+      "valor_ano": 478.8,
+      "meses": [
+        "set/2026",
+        "out/2026",
+        "nov/2026"
+      ],
+      "alertas": [
+        {
+          "tipo": "cobranca_em_dobro",
+          "valor": 39.9,
+          "texto": "cobrado 2 vezes na mesma fatura (04/11, 30/11): pode ser cobrança em dobro; confira se não é só a data de cobrança que mudou"
+        },
+        {
+          "tipo": "aumento",
+          "valor": 5.0,
+          "texto": "subiu de R$ 34,90 para R$ 39,90 (+14,3%) desde set/2026"
+        }
+      ]
+    },
+    {
+      "servico": "MUSICAPP FAMILIA",
+      "chave": "MUSICAPP FAMILIA",
+      "categoria": "Assinaturas e apps",
+      "valor_mes": 34.9,
+      "valor_ano": 418.8,
+      "meses": [
+        "set/2026",
+        "out/2026",
+        "nov/2026"
+      ],
+      "alertas": []
+    },
+    {
+      "servico": "APP IDIOMAS PREMIUM",
+      "chave": "APP IDIOMAS PREMIUM",
+      "categoria": "Assinaturas e apps",
+      "valor_mes": 29.9,
+      "valor_ano": 358.8,
+      "meses": [
+        "set/2026",
+        "out/2026",
+        "nov/2026"
+      ],
+      "alertas": []
+    },
+    {
+      "servico": "CINEPLAY ASSINATURA",
+      "chave": "CINEPLAY",
+      "categoria": "Assinaturas e apps",
+      "valor_mes": 29.9,
+      "valor_ano": 358.8,
+      "meses": [
+        "out/2026",
+        "nov/2026"
+      ],
+      "alertas": []
+    },
+    {
+      "servico": "NUVEMFOTOS 200GB",
+      "chave": "NUVEMFOTOS 200GB",
+      "categoria": "Assinaturas e apps",
+      "valor_mes": 17.2,
+      "valor_ano": 206.4,
+      "meses": [
+        "set/2026",
+        "out/2026",
+        "nov/2026"
+      ],
+      "alertas": [
+        {
+          "tipo": "mesmo_servico",
+          "valor": 0.0,
+          "texto": "mesmo serviço em mais de um plano (também: NUVEMFOTOS 50GB); veja se um só basta"
+        }
+      ]
+    },
+    {
+      "servico": "NUVEMFOTOS 50GB",
+      "chave": "NUVEMFOTOS 50GB",
+      "categoria": "Assinaturas e apps",
+      "valor_mes": 7.9,
+      "valor_ano": 94.8,
+      "meses": [
+        "nov/2026"
+      ],
+      "alertas": [
+        {
+          "tipo": "nova",
+          "valor": 7.9,
+          "texto": "apareceu pela primeira vez em nov/2026 (pode ser teste grátis que virou cobrança)"
+        },
+        {
+          "tipo": "mesmo_servico",
+          "valor": 0.0,
+          "texto": "mesmo serviço em mais de um plano (também: NUVEMFOTOS 200GB); veja se um só basta"
+        }
+      ]
+    }
+  ],
+  "total_recorrentes_mes": 259.6,
+  "cobranca_em_dobro_mes": 39.9,
+  "parcelas": [
+    {
+      "compra": "MAGAZINE CASA TV",
+      "parcela": "07/10",
+      "valor_parcela": 289.9,
+      "faltam": 3,
+      "ainda_falta": 869.7,
+      "ultima": "fev/2027"
+    },
+    {
+      "compra": "LOJA VESTE BEM",
+      "parcela": "02/06",
+      "valor_parcela": 149.83,
+      "faltam": 4,
+      "ainda_falta": 599.32,
+      "ultima": "mar/2027"
+    },
+    {
+      "compra": "CURSO ONLINE EXCEL",
+      "parcela": "03/12",
+      "valor_parcela": 49.7,
+      "faltam": 9,
+      "ainda_falta": 447.3,
+      "ultima": "ago/2027"
+    },
+    {
+      "compra": "ANUIDADE DIFERENCIADA",
+      "parcela": "05/12",
+      "valor_parcela": 32.0,
+      "faltam": 7,
+      "ainda_falta": 224.0,
+      "ultima": "jun/2027"
+    }
+  ],
+  "parcelas_no_mes": 521.43,
+  "parcelas_ainda_falta": 2140.32,
+  "fim_das_parcelas": "ago/2027",
+  "fatura_fantasma": [
+    {
+      "mes": "dez/2026",
+      "parcelas": 521.43,
+      "assinaturas": 259.6,
+      "total": 781.03
+    },
+    {
+      "mes": "jan/2027",
+      "parcelas": 521.43,
+      "assinaturas": 259.6,
+      "total": 781.03
+    },
+    {
+      "mes": "fev/2027",
+      "parcelas": 521.43,
+      "assinaturas": 259.6,
+      "total": 781.03
+    },
+    {
+      "mes": "mar/2027",
+      "parcelas": 231.53,
+      "assinaturas": 259.6,
+      "total": 491.13
+    },
+    {
+      "mes": "abr/2027",
+      "parcelas": 81.7,
+      "assinaturas": 259.6,
+      "total": 341.3
+    },
+    {
+      "mes": "mai/2027",
+      "parcelas": 81.7,
+      "assinaturas": 259.6,
+      "total": 341.3
+    }
+  ],
+  "tarifas": [
+    {
+      "descricao": "ANUIDADE DIFERENCIADA 05/12",
+      "valor": 32.0,
+      "data": "26/11",
+      "no_ano": 384.0
+    },
+    {
+      "descricao": "IOF COMPRA INTERNACIONAL",
+      "valor": 3.12,
+      "data": "30/11",
+      "no_ano": null
+    }
+  ],
+  "encargos": [],
+  "iof": 3.12,
+  "pequenos_gastos": {
+    "quantidade": 7,
+    "total": 219.58
+  },
+  "mesmo_dia_mesmo_valor": [],
+  "pagamento_minimo": {
+    "minimo": 545.0,
+    "sobra_para_o_rotativo": 2721.23,
+    "juros_mes_pct": 14.5,
+    "juros_em_1_mes": 394.58,
+    "divida_em_1_mes": 3115.81,
+    "teto_legal": 5442.46,
+    "nota": "Pela Lei 14.690/2023, juros e encargos do rotativo e do parcelamento da fatura não podem passar de 100% do valor original da dívida."
+  },
+  "indice": {
+    "pontos": 64,
+    "faixa": "pede atenção",
+    "motivos": [
+      [
+        "-15",
+        "possível cobrança em dobro"
+      ],
+      [
+        "-8",
+        "entre 15% e 30% da fatura é parcela"
+      ],
+      [
+        "-5",
+        "assinatura que subiu de preço"
+      ],
+      [
+        "-5",
+        "paga anuidade"
+      ],
+      [
+        "-3",
+        "IOF de compra internacional"
+      ]
+    ]
+  },
+  "categorias_adivinhadas": []
+}

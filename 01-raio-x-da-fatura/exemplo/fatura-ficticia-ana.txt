@@ -42,3 +42,4 @@ DATA   DESCRIÇÃO                          VALOR (R$)
 
 TOTAL DA FATURA                               3266,23
 Pagamento mínimo                                 R$ 545,00
+Juros do rotativo: 14,50% ao mês (CET 419,61% ao ano)

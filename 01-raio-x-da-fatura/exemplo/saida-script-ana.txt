@@ -1,0 +1,58 @@
+RAIO-X DA FATURA · nov/2026 (meses lidos: set/2026, out/2026, nov/2026)
+
+- set/2026: soma R$ 1.924,90 em 18 lançamentos · CONFERE com o total
+- out/2026: soma R$ 2.123,73 em 20 lançamentos · CONFERE com o total
+- nov/2026: soma R$ 3.266,23 em 36 lançamentos · CONFERE com o total
+
+CATEGORIAS (nov/2026, total R$ 3.266,23)
+- Mercado: R$ 1.021,46 (31,3%) · 4 lanç. · média R$ 898,95
+- Alimentação fora: R$ 484,90 (14,8%) · 8 lanç. · média R$ 298,03
+- Transporte: R$ 405,80 (12,4%) · 5 lanç. · média R$ 263,60
+- Assinaturas e apps: R$ 299,50 (9,2%) · 8 lanç. · média R$ 254,33
+- Casa: R$ 289,90 (8,9%) · 1 lanç. · média R$ 289,90
+- Vestuário e beleza: R$ 234,83 (7,2%) · 2 lanç. · média R$ 128,22
+- Lazer e presentes: R$ 129,99 (4,0%) · 1 lanç. · média R$ 64,00
+- Saúde: R$ 129,63 (4,0%) · 2 lanç. · média R$ 64,61
+- Pets: R$ 96,30 (2,9%) · 1 lanç. · média R$ 64,20
+- Compras internacionais: R$ 89,10 (2,7%) · 1 lanç. · média R$ 29,70
+- Educação: R$ 49,70 (1,5%) · 1 lanç. · média R$ 49,70
+- Tarifas e encargos: R$ 35,12 (1,1%) · 2 lanç. · média R$ 33,04
+
+RECORRENTES (a cobrança repetida conta uma vez): R$ 259,60/mês = R$ 3.115,20/ano
+- ACADEMIA FORMA FIT: R$ 99,90/mês (R$ 1.198,80/ano)
+- STREAMFLIX*ASSINATURA: R$ 39,90/mês (R$ 478,80/ano)  >> cobrado 2 vezes na mesma fatura (04/11, 30/11): pode ser cobrança em dobro; confira se não é só a data de cobrança que mudou; subiu de R$ 34,90 para R$ 39,90 (+14,3%) desde set/2026
+- MUSICAPP FAMILIA: R$ 34,90/mês (R$ 418,80/ano)
+- APP IDIOMAS PREMIUM: R$ 29,90/mês (R$ 358,80/ano)
+- CINEPLAY ASSINATURA: R$ 29,90/mês (R$ 358,80/ano)
+- NUVEMFOTOS 200GB: R$ 17,20/mês (R$ 206,40/ano)  >> mesmo serviço em mais de um plano (também: NUVEMFOTOS 50GB); veja se um só basta
+- NUVEMFOTOS 50GB: R$ 7,90/mês (R$ 94,80/ano)  >> apareceu pela primeira vez em nov/2026 (pode ser teste grátis que virou cobrança); mesmo serviço em mais de um plano (também: NUVEMFOTOS 200GB); veja se um só basta
+
+PARCELAS: R$ 521,43 neste mês · ainda falta R$ 2.140,32 · última em ago/2027
+- MAGAZINE CASA TV 07/10: R$ 289,90 · faltam 3 · R$ 869,70 · última fev/2027
+- LOJA VESTE BEM 02/06: R$ 149,83 · faltam 4 · R$ 599,32 · última mar/2027
+- CURSO ONLINE EXCEL 03/12: R$ 49,70 · faltam 9 · R$ 447,30 · última ago/2027
+- ANUIDADE DIFERENCIADA 05/12: R$ 32,00 · faltam 7 · R$ 224,00 · última jun/2027
+
+FATURA FANTASMA (já comprometido antes de qualquer compra nova)
+- dez/2026: R$ 781,03 (parcelas R$ 521,43 + assinaturas R$ 259,60)
+- jan/2027: R$ 781,03 (parcelas R$ 521,43 + assinaturas R$ 259,60)
+- fev/2027: R$ 781,03 (parcelas R$ 521,43 + assinaturas R$ 259,60)
+- mar/2027: R$ 491,13 (parcelas R$ 231,53 + assinaturas R$ 259,60)
+- abr/2027: R$ 341,30 (parcelas R$ 81,70 + assinaturas R$ 259,60)
+- mai/2027: R$ 341,30 (parcelas R$ 81,70 + assinaturas R$ 259,60)
+
+TARIFAS E ENCARGOS
+- ANUIDADE DIFERENCIADA 05/12: R$ 32,00 (no ano: R$ 384,00)
+- IOF COMPRA INTERNACIONAL: R$ 3,12
+PEQUENOS GASTOS (< R$ 50): 7 compras somam R$ 219,58
+MÍNIMO: pagando R$ 545,00, R$ 2.721,23 vão para o rotativo
+  a 14,5% ao mês: R$ 394,58 de juros em 1 mês; a dívida vira R$ 3.115,81; pela Lei 14.690/2023 ela não pode passar de R$ 5.442,46 (o dobro do que foi para o rotativo)
+
+ÍNDICE DE SAÚDE DA FATURA: 64/100 (pede atenção)
+  -15 possível cobrança em dobro
+  -8 entre 15% e 30% da fatura é parcela
+  -5 assinatura que subiu de preço
+  -5 paga anuidade
+  -3 IOF de compra internacional
+
+Painel salvo em painel-ana.html

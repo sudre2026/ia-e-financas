@@ -6,7 +6,7 @@ Quem apresenta é o **João Baptista Sudré**, no Instagram [@eujoaobaptistasudr
 
 | Nº | Habilidade | O que faz | Palavra |
 |---|---|---|---|
-| 01 | [Raio-X da fatura](01-raio-x-da-fatura/) | Mostra para onde foi o dinheiro do cartão, as assinaturas repetidas, as parcelas e as tarifas | FATURA |
+| 01 | [Raio-X da fatura](01-raio-x-da-fatura/) | Consultor da fatura do cartão: contas exatas, cobrança em dobro, assinatura que subiu, fatura fantasma, índice de saúde, painel e mensagens prontas | FATURA |
 
 ## Como usar
 Cada pasta traz:
