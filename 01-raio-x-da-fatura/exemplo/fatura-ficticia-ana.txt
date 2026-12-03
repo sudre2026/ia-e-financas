@@ -1,0 +1,44 @@
+CARTÃO EXEMPLO PLATINUM (dados fictícios)
+Titular: ANA LIMA (pessoa fictícia)   Final do cartão: 0000
+Fatura de novembro de 2026   Vencimento: 10/12/2026
+
+DATA   DESCRIÇÃO                          VALOR (R$)
+03/11  SUPERMERCADO BOM PRECO                 412,37
+03/11  POSTO AVENIDA                          180,00
+04/11  STREAMFLIX*ASSINATURA                   39,90
+05/11  PADARIA PAO QUENTE                      23,50
+05/11  APP DELIVERY*LANCHES                    58,90
+06/11  FARMACIA SAUDE+                         87,45
+07/11  ACADEMIA FORMA FIT                      99,90
+08/11  LOJA VESTE BEM 02/06                   149,83
+08/11  APP DELIVERY*PIZZARIA                   72,00
+09/11  UBER*TRIP                               24,80
+10/11  NUVEMFOTOS 200GB                        17,20
+10/11  NUVEMFOTOS 50GB                          7,90
+11/11  SUPERMERCADO BOM PRECO                 236,14
+12/11  MAGAZINE CASA TV 07/10                 289,90
+12/11  APP IDIOMAS PREMIUM                     29,90
+13/11  RESTAURANTE SABOR CASEIRO               64,00
+14/11  UBER*TRIP                               19,60
+15/11  MUSICAPP FAMILIA                        34,90
+15/11  PET SHOP AMIGO FIEL                     96,30
+16/11  APP DELIVERY*JAPONES                   118,50
+17/11  POSTO AVENIDA                          150,00
+18/11  CINEPLAY ASSINATURA                     29,90
+19/11  PADARIA PAO QUENTE                      31,20
+20/11  SUPERMERCADO BOM PRECO                 198,66
+21/11  CURSO ONLINE EXCEL 03/12                49,70
+22/11  APP DELIVERY*LANCHES                    46,90
+23/11  PRESENTE LOJA KIDS                     129,99
+24/11  FARMACIA SAUDE+                         42,18
+25/11  UBER*TRIP                               31,40
+26/11  ANUIDADE DIFERENCIADA 05/12             32,00
+27/11  SALAO BELEZA PURA                       85,00
+28/11  SUPERMERCADO BOM PRECO                 174,29
+29/11  APP DELIVERY*PIZZARIA                   69,90
+30/11  IOF COMPRA INTERNACIONAL                 3,12
+30/11  LOJA ONLINE INTL USD                    89,10
+30/11  STREAMFLIX*ASSINATURA                   39,90
+
+TOTAL DA FATURA                               3266,23
+Pagamento mínimo                                 R$ 545,00

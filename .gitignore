@@ -1,0 +1,9 @@
+_video/*.mp4
+_video/**/*.mp4
+_video/**/*.f32
+_video/**/*.wav
+_video/**/*.jpg
+_video/**/voz.mp3
+
+# producao interna dos videos
+_video/
